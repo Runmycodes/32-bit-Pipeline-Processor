@@ -6,3 +6,5 @@ This processor will require a 32-bit ALU for mathematical operations, a 32-bit R
 You will first need to specify your ISA, which instructions it will have and what they will do(ADD, SUB, LW, LDA, etc.). You will also need to choose your format, for each instruction there is a certain format that it follow. I implemented all 3, R-type, J-type, I-type. Next, you need to decide what is the opcode for each of these instructions. Opcode size can be to your wish, I used 6 bits, to match the 32 bit size for the formatting. It also gives you room for adding 64 different instructions. Then you need to define a control table.
 
 For the control table, write down what your control signals are. Let's say RegWrite. It will control whether data will be written to all the resistors in Register File or not. So during ADD, does it need to be written to Register files? Yes, then put a 1 in the table row. Then do the rest. 
+
+You can read more in the showcase doc file.
